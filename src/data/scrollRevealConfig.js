@@ -51,6 +51,13 @@ export const targetElements = [
     },
   },
   {
+    element: ".experience-card",
+    animation: {
+      delay: 500,
+      origin: "bottom",
+    },
+  },
+  {
     element: ".project-wrapper__text",
     animation: {
       delay: 500,

@@ -1,0 +1,112 @@
+#experience {
+  background-color: $white-color;
+  color: $dark-blue-text;
+  margin-top: -10rem;
+  padding-top: 15rem;
+  padding-bottom: 4rem;
+
+  @include respond(tab-land) {
+    margin-top: 0;
+    padding-top: 5rem;
+    padding-bottom: 3rem;
+  }
+
+  .experience-wrapper {
+    max-width: 96rem;
+    margin: 0 auto;
+
+    .experience-card {
+      background-color: $white-color;
+      border: 1px solid rgba($dark-blue-text, 0.08);
+      border-left: 4px solid $primary-color;
+      border-radius: 0.6rem;
+      padding: 3rem 3.4rem;
+      text-align: left;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06), 0 2px 6px rgba(0, 0, 0, 0.04);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+      &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08), 0 4px 10px rgba(0, 0, 0, 0.05);
+      }
+
+      @include respond(phone) {
+        padding: 2.2rem 2rem;
+      }
+
+      &__header {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 1rem 2rem;
+        margin-bottom: 1.8rem;
+      }
+
+      &__role {
+        font-size: $mid-font-size;
+        font-weight: 700;
+        color: $dark-blue-text;
+        margin: 0;
+
+        @include respond(phone) {
+          font-size: 2rem;
+        }
+      }
+
+      &__company {
+        color: $primary-color;
+        font-weight: 700;
+      }
+
+      &__period {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: $primary-color;
+        background-color: rgba($primary-color, 0.08);
+        padding: 0.45rem 1.2rem;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+
+      &__bullets {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 2rem 0;
+
+        li {
+          position: relative;
+          padding-left: 2rem;
+          font-family: "Montserrat", sans-serif;
+          font-size: $default-font-size;
+          line-height: 1.65;
+          color: $dark-blue-text;
+          margin-bottom: 1.2rem;
+
+          &:last-child {
+            margin-bottom: 0;
+          }
+
+          &::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.95rem;
+            width: 0.7rem;
+            height: 0.7rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, $primary-color, $secondary-color);
+          }
+        }
+      }
+
+      &__tech {
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: $primary-color;
+        margin: 0;
+      }
+    }
+  }
+}
